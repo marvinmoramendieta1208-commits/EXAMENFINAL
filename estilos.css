@@ -1,0 +1,91 @@
+
+:root{
+  --brand:#8fb9f8;
+  --dark:#000000;
+  --soft:#ffffff;
+}
+
+body{
+  background: linear-gradient(135deg, #e8f3ff, #ffffff 45%, #f2fff8);
+}
+
+
+.brand-badge{
+  width:32px;height:32px;border-radius:10px;
+  display:grid;place-items:center;
+  background: rgba(255, 255, 255, 0.18);
+  border:1px solid rgba(255,255,255,.35);
+}
+#mainNav{
+  background-color: #55971e !important; 
+}
+
+.hero-img{
+  height: 520px;              
+  object-fit: cover;
+  filter: saturate(1.05) contrast(1.02);
+}
+.hero .carousel-caption{
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.45);
+}
+
+
+.card-soft{
+  border: 1px solid rgba(13,110,253,.12);
+  border-radius: 18px;
+  box-shadow: 0 10px 30px rgba(11,18,32,.06);
+}
+
+
+.icon-circle{
+  width:56px;height:56px;border-radius:16px;
+  display:grid;place-items:center;
+  background: var(--soft);
+  border: 1px solid rgba(13,110,253,.15);
+  font-size: 1.4rem;
+}
+
+
+.about-img{
+  height: 220px;
+  object-fit: cover;
+}
+
+
+.spy-box{
+  max-height: 340px;
+  overflow: auto;
+  padding-right: 6px;
+}
+
+.product-img{
+  height: 210px;
+  object-fit: cover;
+}
+.product-card{
+  border-radius: 18px;
+  overflow: hidden;
+  transition: transform .18s ease, box-shadow .18s ease;
+}
+.product-card:hover{
+  transform: translateY(-2px);
+  box-shadow: 0 16px 45px rgba(11,18,32,.10);
+}
+
+
+.footer-dark{
+  background: var(--dark);
+}
+.icon-link{
+  display:inline-grid;place-items:center;
+  width:38px;height:38px;border-radius:12px;
+  color: rgba(255,255,255,.85);
+  background: rgba(255,255,255,.08);
+  margin-left: 8px;
+  text-decoration:none;
+}
+.icon-link:hover{ color:#fff; background: rgba(255,255,255,.14); }
+
+@media (max-width: 576px){
+  .hero-img{ height: 360px; }
+}
